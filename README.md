@@ -175,8 +175,7 @@ It returns a list of similar tourist attractions based on cosine similarity.
 
 ### Recommendation Results
 
-![alt text](image.png)
-
+![alt text](image/image.png)
 ---
 
 ## 🛠️ Technologies and Libraries
