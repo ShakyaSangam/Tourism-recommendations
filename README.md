@@ -1,4 +1,4 @@
-# 📊 Part 2: Tourism Data Analysis & Recommendation System
+# 📊 Tourism Data Analysis & Recommendation System
 
 ## Project Overview
 
