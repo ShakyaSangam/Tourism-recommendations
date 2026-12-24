@@ -175,12 +175,13 @@ It returns a list of similar tourist attractions based on cosine similarity.
 
 ### Recommendation Results
 
-Place ID	Place Name	Category	City	Similarity
-128	Gumuk Pasir Parangkusumo	Taman Hiburan	Yogyakarta	0.337
-354	Semarang Contemporary Art Gallery	Budaya	Semarang	0.260
-428	Monumen Bambu Runcing Surabaya	Budaya	Surabaya	0.206
-97	Monumen Yogya Kembali	Budaya	Yogyakarta	0.204
-112	Bukit Bintang Yogyakarta	Taman Hiburan	Yogyakarta	0.201
+| Place ID	|  Place Name |	Category |	City |	Similarity |
+|---|---|
+|128 |	Gumuk Pasir Parangkusumo |	Taman Hiburan |	Yogyakarta |	0.337 |
+|354 |	Semarang Contemporary Art Gallery |	Budaya |	Semarang |	0.260 |
+|428 |	Monumen Bambu Runcing Surabaya |	Budaya |	Surabaya |	0.206 |
+|97	 |Monumen Yogya Kembali |	Budaya |	Yogyakarta |	0.204 |
+|112 |	Bukit Bintang Yogyakarta |	Taman Hiburan |	Yogyakarta |	0.201 |
 
 ---
 
